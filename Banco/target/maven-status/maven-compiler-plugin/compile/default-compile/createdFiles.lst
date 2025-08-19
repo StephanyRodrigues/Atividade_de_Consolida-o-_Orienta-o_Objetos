@@ -1,0 +1,6 @@
+br\com\banco\model\ContaPoupanca.class
+br\com\banco\model\Main.class
+br\com\banco\model\Banco.class
+br\com\banco\model\OperacoesBancarias.class
+br\com\banco\model\ContaBancaria.class
+br\com\banco\model\ContaCorrente.class
